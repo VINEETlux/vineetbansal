@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fbit - Energy Bars & Drinks</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 2em;
+            font-weight: bold;
+            color: #ff6b35;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #ff6b35;
+        }
+
+        /* Products Section */
+        .products {
+            padding: 60px 0;
+            background-color: #fff;
+        }
+        .products h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            color: #333;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .product {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .product:hover {
+            transform: translateY(-10px);
+        }
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .product-content {
+            padding: 20px;
+        }
+        .product h3 {
+            margin-bottom: 10px;
+            color: #ff6b35;
+        }
+        .product p {
+            margin-bottom: 15px;
+        }
+
+        /* About Section */
+        .about {
+            padding: 60px 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        .about h2 {
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 60px 0;
+            background-color: #fff;
+        }
+        .contact h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+        }
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .contact-details {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+        footer .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        footer ul {
+            list-style: none;
+            display: flex;
+        }
+        footer ul li {
+            margin-left: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+            nav ul li {
+                margin: 10px 0;
+            }
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">fbit</div>
+            <nav>
+                <ul>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Our Products</h2>
+            <div class="product-grid">
+                <!-- Energy Drinks -->
+                <div class="product">
+                    <img src="https://source.unsplash.com/featured/?mango-drink" alt="Mango Energy Drink">
+                    <div class="product-content">
+                        <h3>Mango Energy Drink</h3>
+                        <p>Tropical mango flavor packed with vitamins and caffeine for a refreshing boost.</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="https://source.unsplash.com/featured/?apple-drink" alt="Apple Energy Drink">
+                    <div class="product-content">
+                        <h3>Apple Energy Drink</h3>
+                        <p>Crisp apple taste with natural energy enhancers to keep you going.</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="https://source.unsplash.com/featured/?chocolate-drink" alt="Chocolate Energy Drink">
+                    <div class="product-content">
+                        <h3>Chocolate Energy Drink</h3>
+                        <p>Rich chocolate flavor blended with energizing ingredients for indulgence and power.</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="https://source.unsplash.com/featured/?berry-drink" alt="Berry Blast Energy Drink">
+                    <div class="product-content">
+                        <h3>Berry Blast Energy Drink</h3>
+                        <p>Mixed berry explosion with antioxidants and a caffeine kick.</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <!-- New Chocolate Flavor with 3D Photo Theme -->
+                <div class="product">
+                    <img src="https://source.unsplash.com/featured/?3d-chocolate-bottle" alt="3D Chocolate Energy Drink">
+                    <div class="product-content">
+                        <h3>3D Chocolate Energy Drink</h3>
+                        <p>Indulge in our premium chocolate flavor with a stunning 3D visual twist – creamy, rich, and packed with energy-boosting goodness.</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="https://source.unsplash.com/featured/?3d-chocolate-bar" alt="3D Chocolate Energy Bar">
+                    <div class="product-content">
+                        <h3>3D Chocolate Energy Bar</h3>
+                        <p>Experience the decadent chocolate flavor in a themed 3D presentation – chewy, nutritious, and irresistibly energizing.</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <!-- Energy Bars -->
+                <div class="product">
+                    <img src="https://source.unsplash.com/featured/?mango-bar" alt="Mango Energy Bar">
+                    <div class="product-content">
+                        <h3>Mango Energy Bar</h3>
+                        <p>Chewy mango-flavored bar with nuts and fruits for sustained energy.</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="https://source.unsplash.com/featured/?apple-bar" alt="Apple Energy Bar">
+                    <div class="product-content">
+                        <h3>Apple Energy Bar</h3>
+                        <p>Apple-infused bar with oats and protein for a healthy snack.</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="https://source.unsplash.com/featured/?chocolate-bar" alt="Chocolate Energy Bar">
+                    <div class="product-content">
+                        <h3>Chocolate Energy Bar</h3>
+                        <p>Decadent chocolate bar loaded with energy-boosting ingredients.</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="https://source.unsplash.com/featured/?citrus-bar" alt="Citrus Punch Energy Bar">
+                    <div class="product-content">
+                        <h3>Citrus Punch Energy Bar</h3>
+                        <p>Zesty citrus flavor in a convenient bar for on-the-go fueling.</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About fbit</h2>
+            <p>At fbit, we're passionate about providing high-quality energy bars and drinks made with natural ingredients. Our flavors are inspired by nature, ensuring every sip or bite delivers the boost you need without compromise.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <div class="contact-details">
+                <p>Email: info@fbit.com | Phone: (123) 456-7890</p>
+                <p>Address: 123 Energy Lane, Flavor City, USA</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 fbit. All rights reserved.</p>
+            <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for nav links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
